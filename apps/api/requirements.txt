@@ -1,7 +1,7 @@
-fastapi==0.143.2
-uvicorn[standard]==0.54.0
-python-multipart==0.0.32
-boto3==1.43.114
-psycopg[binary]==3.3.6
-psycopg-pool==3.3.3
-prometheus-client==0.26.0
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+boto3==1.45.5
+psycopg[binary]==3.3.10
+psycopg-pool==3.3.4
+prometheus-client==0.27.0
